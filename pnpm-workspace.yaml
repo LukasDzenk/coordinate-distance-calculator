@@ -5,18 +5,58 @@ engineStrict: true
 resolutionMode: highest
 shamefullyHoist: true
 minimumReleaseAge: 10080
-# Version-scoped exemptions for the Next 16.3.0 release (published inside
-# the 7-day window); remove once it has aged past the gate.
 minimumReleaseAgeExclude:
-  - next@16.3.0
-  - eslint-config-next@16.3.0
-  - '@next/env@16.3.0'
-  - '@next/eslint-plugin-next@16.3.0'
-  - '@next/swc-darwin-arm64@16.3.0'
-  - '@next/swc-darwin-x64@16.3.0'
-  - '@next/swc-linux-arm64-gnu@16.3.0'
-  - '@next/swc-linux-arm64-musl@16.3.0'
-  - '@next/swc-linux-x64-gnu@16.3.0'
-  - '@next/swc-linux-x64-musl@16.3.0'
-  - '@next/swc-win32-arm64-msvc@16.3.0'
-  - '@next/swc-win32-x64-msvc@16.3.0'
+  # Next 16.5.0 (published 2026-12-02, inside the 7-day window) and the two
+  # packages it requires at versions that are also inside the window (sharp
+  # 0.35.6, @next/safe-image-optimization 0.0.5). Remove after 2026-12-09.
+  - next@16.5.0
+  - '@next/env@16.5.0'
+  - '@next/swc-darwin-arm64@16.5.0'
+  - '@next/swc-darwin-x64@16.5.0'
+  - '@next/swc-linux-arm64-gnu@16.5.0'
+  - '@next/swc-linux-arm64-musl@16.5.0'
+  - '@next/swc-linux-x64-gnu@16.5.0'
+  - '@next/swc-linux-x64-musl@16.5.0'
+  - '@next/swc-win32-arm64-msvc@16.5.0'
+  - '@next/swc-win32-x64-msvc@16.5.0'
+  - '@next/safe-image-optimization@0.0.5'
+  - '@next/safe-image-optimization-darwin-arm64@0.0.5'
+  - '@next/safe-image-optimization-darwin-x64@0.0.5'
+  - '@next/safe-image-optimization-freebsd-wasm@0.0.5'
+  - '@next/safe-image-optimization-linux-arm64-gnu@0.0.5'
+  - '@next/safe-image-optimization-linux-arm64-musl@0.0.5'
+  - '@next/safe-image-optimization-linux-riscv64-gnu@0.0.5'
+  - '@next/safe-image-optimization-linux-x64-gnu@0.0.5'
+  - '@next/safe-image-optimization-linux-x64-musl@0.0.5'
+  - '@next/safe-image-optimization-webcontainers-wasm@0.0.5'
+  - '@next/safe-image-optimization-win32-arm64-msvc@0.0.5'
+  - '@next/safe-image-optimization-win32-x64-msvc@0.0.5'
+  - sharp@0.35.6
+  - '@img/sharp-darwin-arm64@0.35.6'
+  - '@img/sharp-darwin-x64@0.35.6'
+  - '@img/sharp-freebsd-wasm32@0.35.6'
+  - '@img/sharp-libvips-darwin-arm64@1.3.5'
+  - '@img/sharp-libvips-darwin-x64@1.3.5'
+  - '@img/sharp-libvips-linux-arm@1.3.5'
+  - '@img/sharp-libvips-linux-arm64@1.3.5'
+  - '@img/sharp-libvips-linux-ppc64@1.3.5'
+  - '@img/sharp-libvips-linux-riscv64@1.3.5'
+  - '@img/sharp-libvips-linux-s390x@1.3.5'
+  - '@img/sharp-libvips-linux-x64@1.3.5'
+  - '@img/sharp-libvips-linuxmusl-arm64@1.3.5'
+  - '@img/sharp-libvips-linuxmusl-x64@1.3.5'
+  - '@img/sharp-linux-arm@0.35.6'
+  - '@img/sharp-linux-arm64@0.35.6'
+  - '@img/sharp-linux-ppc64@0.35.6'
+  - '@img/sharp-linux-riscv64@0.35.6'
+  - '@img/sharp-linux-s390x@0.35.6'
+  - '@img/sharp-linux-x64@0.35.6'
+  - '@img/sharp-linuxmusl-arm64@0.35.6'
+  - '@img/sharp-linuxmusl-x64@0.35.6'
+  - '@img/sharp-webcontainers-wasm32@0.35.6'
+  - '@img/sharp-win32-arm64@0.35.6'
+  - '@img/sharp-win32-ia32@0.35.6'
+  - '@img/sharp-win32-x64@0.35.6'
+  - '@img/sharp-wasm32@0.35.6'
+  - eslint-config-next@16.5.0
+  - '@next/eslint-plugin-next@16.5.0'

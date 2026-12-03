@@ -10,6 +10,8 @@ const LOCALES =
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // The Docker image runs the standalone server (docker/app/Dockerfile).
+  output: "standalone",
   typedRoutes: true,
   async rewrites() {
     return {
